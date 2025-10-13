@@ -1,0 +1,126 @@
+.banniere_asie {
+    position: relative;
+    height: 400px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 1; 
+    overflow: hidden;
+    background-color: #333; 
+}
+
+.image_asie {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1; 
+    opacity: 0.7; 
+}
+
+.banniere_asie h1, 
+.banniere_asie p {
+    color: white; 
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    padding: 0 15px;
+    max-width: 800px;
+}
+
+.banniere_asie h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.banniere_asie p {
+    font-size: 1.2em;
+    line-height: 1.5;
+}
+
+.titre_japon {
+    text-align: center;
+    font-size: 2.5em;
+    margin: 40px 0 20px 0;
+    color: #333333;
+    background-color: #91DC5B;
+    padding: 10px 0;
+    border-radius: 8px;
+}
+
+.sous_titre_japon {
+    text-align: center;
+    font-size: 1.8em;
+    margin: 20px 0;
+    color: #333333;
+    font-weight: bold;
+    padding: 8px 0;
+    border-radius: 6px;
+}
+
+.contenu_asie{
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 20px;
+    line-height: 1.6;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 70vw;
+    margin: auto;
+}
+
+.conseil_japon {
+    width: 50%;
+}
+
+span {
+background: #91DC5B;
+padding: 2px 6px;
+border-radius: 4px;
+    
+}
+
+.image_article_japon {
+     object-fit: cover;
+     width: 67vw;
+     height: 30vh;
+     margin: 10px 0;
+     border-radius: 8px;
+     box-shadow: 0 4px 8px rgba(0, 0,0, 0.1);
+}
+
+.liste_quartier {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 20px;
+    padding-top: 10px;
+}
+
+.sous_sous_titre {
+    font-size: 25px;
+    padding: 10px;
+    margin: 10px;
+    color: #333333;
+    border-radius: 4px;
+    background:  #91DC5B ;
+    font-weight: bold;
+}
+
+
+@media (max-width: 768px) {
+
+    .contenu_asie {
+        width: 90vw;
+        padding: 15px;
+    }
+
+    .image_article_japon {
+        width: 90vw;
+        height: auto;
+    }
+}
