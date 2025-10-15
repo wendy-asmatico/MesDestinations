@@ -111,6 +111,12 @@ border-radius: 4px;
     font-weight: bold;
 }
 
+.conseil {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+
+}
 
 @media (max-width: 768px) {
 

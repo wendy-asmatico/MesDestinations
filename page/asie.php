@@ -48,40 +48,70 @@
     <h3 class="sous_sous_titre">Osaka : La Capitale de la Gastronomie</h3>
 
     <p>Osaka est réputée pour sa cuisine de rue délicieuse et son ambiance animée.</p>
-    <ul>
-        <li>Dotonbori : Le quartier emblématique avec ses enseignes lumineuses, ses restaurants et ses spécialités locales comme le takoyaki et l'okonomiyaki.</li>
-        <li>Château d'Osaka : Un symbole historique entouré de jardins magnifiques  et de douves.</li>
-        <li>Umeda Sky Building : Un gratte-ciel avec une plateforme d'observation offrant une vue imprenable sur la ville.</li>
+    <ul class="liste_quartier">
+        <li><span>Dotonbori :</span> Le quartier emblématique avec ses enseignes lumineuses, ses restaurants et ses spécialités locales comme le takoyaki et l'okonomiyaki.</li>
+        <li><span>Château d'Osaka :</span> Un symbole historique entouré de jardins magnifiques  et de douves.</li>
+        <li><span>Umeda Sky Building :</span> Un gratte-ciel avec une plateforme d'observation offrant une vue imprenable sur la ville.</li>
     </ul>     
 
-    <h2 class="sous_titre_japon"> Quand Partir ?</h2>
+    <h2 class="sous_sous_titre"> Quand Partir ?</h2>
 
     <h3>Les Meilleures Saisons pour Visiter le Japon</h3>
     <p>Le Japon offre des expériences uniques à chaque saison, mais certaines périodes sont particulièrement recommandées pour profiter pleinement de la beauté du pays.</p>
 
-    <ul>
-        <li>Printemps (Mars-Mai) : Pour admirer les cerisiers en fleurs (Sakura) et profiter d'un temps doux.</li>
-        <li>Automne (Septembre-Novembre) : Pour voir les érables se parer de couleurs éclatantes (Koyo) et bénéficier d'un temps agréable.</li>
-        <li>Été (Juin-Août) : Bien que chaud et humide, c'est la saison des festivals (Matsuri) et des activités estivales.</li>
-        <li>Hiver (Décembre-Février) : Froid et sec, idéal pour les sports d'hiver et pour voir le Mont Fuji dégagé.</li>
+    <ul class="liste_quartier">
+        <li><span>Printemps (Mars-Mai) :</span> Pour admirer les cerisiers en fleurs (Sakura) et profiter d'un temps doux.</li>
+        <li><span>Automne (Septembre-Novembre) :</span> Pour voir les érables se parer de couleurs éclatantes (Koyo) et bénéficier d'un temps agréable.</li>
+        <li><span>Été (Juin-Août) :</span> Bien que chaud et humide, c'est la saison des festivals (Matsuri) et des activités estivales.</li>
+        <li><span>Hiver (Décembre-Février) :</span> Froid et sec, idéal pour les sports d'hiver et pour voir le Mont Fuji dégagé.</li>
     </ul>   
     <p>Évitez la saison des pluies (Juin-Juillet) et la période des typhons (Août-Septembre) pour un voyage plus confortable.</p>
 
-    <h2 class="sous_titre_japon">Conseils Pratiques</h2>
+    <h2 class="sous_sous_titre">Conseils Pratiques</h2>
 
     <p>Pour un voyage réussi au Japon, voici quelques conseils pratiques à garder en tête :</p>
 
-    <ul>
-        <li>Visa : Vérifiez les exigences de visa selon votre nationalité.</li>
-        <li>Hébergement : Réservez à l'avance, surtout pendant les saisons touristiques.</li>
-        <li>Étiquette : Apprenez les bases des coutumes japonaises (salutations, utilisation des baguettes, etc.).</li>
-        <li>Wi-Fi : Louez un pocket Wi-Fi ou une carte SIM locale pour rester connecté.</li>
+    <ul class="liste_quartier">
+        <li><span>Visa :</span> Vérifiez les exigences de visa selon votre nationalité.</li>
+        <li><span>Hébergement : </span>Réservez à l'avance, surtout pendant les saisons touristiques.</li>
+        <li><span>Étiquette :</span> Apprenez les bases des coutumes japonaises (salutations, utilisation des baguettes, etc.).</li>
+        <li><span>Wi-Fi :</span> Louez un pocket Wi-Fi ou une carte SIM locale pour rester connecté.</li>
     </ul>   
 
-    <h2 class="sous_titre_japon">Informations Utiles</h2>
+    <h2 class="sous_sous_titre">Informations Utiles</h2>
     <p>Quelques informations pratiques pour faciliter votre séjour au Japon :</p>
-    <img src="/MesDestinations/assets/image/conseil.png" alt="conseil" class="conseil_japon">
-</div>
+
+<article class="conseil"> 
+        <img src="/MesDestinations/assets/image/icon/drapeau_japon.png" alt="visa" class="icon">
+        <h3>Langue : Japonais</h3>
+        <p>Bien que le japonais soit la langue officielle, l'anglais est couramment utilisé dans les zones touristiques.</p>
+</article>
+
+<article class="conseil">
+        <img src="/MesDestinations/assets/image/icon/yen.png" alt="monnaie" class="icon"> 
+        <h3> Monnaie : Yen (JPY)</h3>
+        <p>Le yen est la monnaie officielle du Japon. Les cartes de crédit sont largement acceptées, mais il est conseillé d'avoir un peu d'argent liquide pour les petits achats.</p>
+</article>
+
+<article class="conseil">
+    <img src="/MesDestinations/assets/image/icon/train_japonais.png" alt="vol" class="icon"> 
+    <h3>Transport : Train</h3>
+    <p>Le Japan Rail Pass est un excellent investissement pour voyage en train à grande vitesse</p>
+</article>
+
+<article class="conseil">
+    <img src="/MesDestinations/assets/image/icon/daruma.png" alt="icon_daruma" class="icon"> 
+    <h3>Culture : Temple et Tradition</h3>
+    <p>Respectez les coutumes locales, notamment dans les temples et les sanctuaires. Enlevez vos chaussures avant d'entrer dans une maison japonaise.</p>
+</article>
+
+<article class="conseil">
+    <img src="/MesDestinations/assets/image/icon/sushi.png" alt="icon_sushi" class="icon">
+    <h3> Gastronomie : Riz et poisson</h3>
+    <p>La gastronomie japonaise est variés, passé des sushis au ramens sans oublié les Okonomiakis. Il y en a pour tout les goûts</p>
+</article>
+
+
 </section>
 
 <section id="Chine"> 
