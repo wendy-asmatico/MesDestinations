@@ -80,116 +80,147 @@
 
     <h2 class="sous_sous_titre">Informations Utiles</h2>
     <p>Quelques informations pratiques pour faciliter votre séjour au Japon :</p>
-
-<article class="conseil"> 
+<div class="conseil_japan">
+<section class="conseil"> 
         <img src="/MesDestinations/assets/image/icon/drapeau_japon.png" alt="visa" class="icon">
         <h3>Langue : Japonais</h3>
         <p>Bien que le japonais soit la langue officielle, l'anglais est couramment utilisé dans les zones touristiques.</p>
-</article>
+</section>
 
-<article class="conseil">
+<section class="conseil">
         <img src="/MesDestinations/assets/image/icon/yen.png" alt="monnaie" class="icon"> 
         <h3> Monnaie : Yen (JPY)</h3>
         <p>Le yen est la monnaie officielle du Japon. Les cartes de crédit sont largement acceptées, mais il est conseillé d'avoir un peu d'argent liquide pour les petits achats.</p>
-</article>
+</section>
 
-<article class="conseil">
+<section class="conseil">
     <img src="/MesDestinations/assets/image/icon/train_japonais.png" alt="vol" class="icon"> 
     <h3>Transport : Train</h3>
     <p>Le Japan Rail Pass est un excellent investissement pour voyage en train à grande vitesse</p>
-</article>
+</section>
 
-<article class="conseil">
+<section class="conseil">
     <img src="/MesDestinations/assets/image/icon/daruma.png" alt="icon_daruma" class="icon"> 
     <h3>Culture : Temple et Tradition</h3>
     <p>Respectez les coutumes locales, notamment dans les temples et les sanctuaires. Enlevez vos chaussures avant d'entrer dans une maison japonaise.</p>
-</article>
+</section>
 
-<article class="conseil">
+<section class="conseil">
     <img src="/MesDestinations/assets/image/icon/sushi.png" alt="icon_sushi" class="icon">
     <h3> Gastronomie : Riz et poisson</h3>
     <p>La gastronomie japonaise est variés, passé des sushis au ramens sans oublié les Okonomiakis. Il y en a pour tout les goûts</p>
-</article>
+</section>
+</div>
 
 
 </section>
 
 <section id="Chine"> 
-
+    
     <h1 class="titre_japon">La Chine</h1>
 
 
 <div class="contenu_asie">
-    <h2>La Chine : Un Voyage à Travers l'Histoire et la Culture</h2>
-    <p>Absolument ! Voici la même description structurée pour la Chine, en gardant à l'esprit une présentation web visuellement engageante.
+    
+    <h2 class="sous_titre_japon">La Chine : Immensité et Diversité Millénaire</h2>
+    <p>La Chine est un pays-continent d'une richesse culturelle et historique inouïe. Des gratte-ciel futuristes de ses métropoles aux paysages montagneux époustouflants, en passant par ses sites antiques empreints de sagesse, la Chine offre une palette d'expériences inégalée. C'est un voyage à travers le temps, où la modernité la plus audacieuse côtoie les traditions les plus profondes.</p>
 
-La Chine : Immensité et Diversité Millénaire
-La Chine est un pays-continent d'une richesse culturelle et historique inouïe. Des gratte-ciel futuristes de ses métropoles aux paysages montagneux époustouflants, en passant par ses sites antiques empreints de sagesse, la Chine offre une palette d'expériences inégalée. C'est un voyage à travers le temps, où la modernité la plus audacieuse côtoie les traditions les plus profondes.</p>
+    <img src="/MesDestinations/assets/image/chine.jpg" alt="Paysage chinois avec la Grande Muraille" class="image_article_japon">
 
-    <h2>Destinations Incontournables</h2>
-    <h3>Pékin : La Capitale Impériale</h3>
+
+    <h2 class="sous_titre_japon">Destinations Incontournables</h2>
+    
+    <h3 class="sous_sous_titre">Pékin : La Capitale Impériale</h3>
     
     <p>Pékin, ou Beijing, est le cœur politique et culturel de la Chine, une ville où chaque coin de rue raconte une histoire millénaire.</p>
-    <ul>
-        <li>La Cité Interdite : Ancienne résidence des empereurs chinois, ce palais majestueux est un chef-d'œuvre d'architecture et d'histoire.</li>
-        <li>La Grande Muraille : Une des sept merveilles du monde, cette fortification impressionnante s'étend sur des milliers de kilomètres à travers les montagnes.</li>
-        <li>Le Temple du Ciel : Un site sacré où les empereurs priaient pour de bonnes récoltes, entouré de jardins paisibles.</li>
-        <li>Place Tiananmen : La plus grande place publique du monde, riche en histoire moderne.</li>
+    <ul class="liste_quartier">
+        <li><span>La Cité Interdite :</span> Ancienne résidence des empereurs chinois, ce palais majestueux est un chef-d'œuvre d'architecture et d'histoire.</li>
+        <li><span>La Grande Muraille :</span> Une des sept merveilles du monde, cette fortification impressionnante s'étend sur des milliers de kilomètres à travers les montagnes.</li>
+        <li><span>Le Temple du Ciel :</span> Un site sacré où les empereurs priaient pour de bonnes récoltes, entouré de jardins paisibles.</li>
+        <li><span>Place Tiananmen :</span> La plus grande place publique du monde, riche en histoire moderne.</li>
     </ul> 
 
-    <h3>Shanghai : La Métropole Futuriste</h3>
+    <h3 class="sous_sous_titre">Shanghai : La Métropole Futuriste</h3>
 
     <p>Shanghai est une ville dynamique qui incarne la modernité et l'innovation en Chine.</p>
 
-    <ul>
-        <li>Le Bund : Une promenade emblématique le long du fleuve Huangpu, offrant une vue spectaculaire sur les gratte-ciel futuristes de Pudong.</li>
-        <li>Jardin Yuyuan : Un jardin classique chinois au cœur de la vieille ville, avec des pavillons, des étangs et des ponts pittoresques.</li>
-        <li>Tour de la Perle de l'Orient : Une tour emblématique offrant une vue panoramique sur la ville depuis son observatoire.</li>
-        <li>Nanjing Road : La rue commerçante la plus célèbre de Shanghai, idéale pour le shopping et la découverte culinaire.</li>
+    <ul class="liste_quartier">
+        <li><span>Le Bund :</span> Une promenade emblématique le long du fleuve Huangpu, offrant une vue spectaculaire sur les gratte-ciel futuristes de Pudong.</li>
+        <li><span>Jardin Yuyuan :</span> Un jardin classique chinois au cœur de la vieille ville, avec des pavillons, des étangs et des ponts pittoresques.</li>
+        <li><span>Tour de la Perle de l'Orient :</span> Une tour emblématique offrant une vue panoramique sur la ville depuis son observatoire.</li>
+        <li><span>Nanjing Road :</span> La rue commerçante la plus célèbre de Shanghai, idéale pour le shopping et la découverte culinaire.</li>
     </ul> 
 
-    <h3>Xian : La Cité des Guerriers de Terre Cuite</h3>
+    <h3 class="sous_sous_titre">Xian : La Cité des Guerriers de Terre Cuite</h3>
 
     <p>Xian est une ville historique qui fut autrefois la capitale de plusieurs dynasties chinoises.</p>
-    <ul>
-        <li>Armée de Terre Cuite : Un site archéologique fascinant où des milliers de statues grandeur nature de soldats et chevaux gardent la tombe du premier empereur Qin Shi Huang.</li>
-        <li>La Muraille de la Ville : Une des murailles urbaines les mieux préservées de Chine, offrant une vue imprenable sur la ville.</li>
-        <li>Grande Mosquée de Xian : Un mélange unique d'architecture chinoise et islamique, témoignant de l'histoire multiculturelle de la ville.</li>
-        <li>Quartier Musulman : Un quartier animé avec des marchés, des restaurants et une atmosphère vibrante.</li>
-</ul>   
+    <ul class="liste_quartier">
+        <li><span>Armée de Terre Cuite :</span> Un site archéologique fascinant où des milliers de statues grandeur nature de soldats et chevaux gardent la tombe du premier empereur Qin Shi Huang.</li>
+        <li><span>La Muraille de la Ville :</span> Une des murailles urbaines les mieux préservées de Chine, offrant une vue imprenable sur la ville.</li>
+        <li><span>Grande Mosquée de Xian :</span> Un mélange unique d'architecture chinoise et islamique, témoignant de l'histoire multiculturelle de la ville.</li>
+        <li><span>Quartier Musulman :</span> Un quartier animé avec des marchés, des restaurants et une atmosphère vibrante.</li>
+    </ul>   
 
-    <h2> Quand Partir ?</h2>
+     <h2 class="sous_sous_titre"> Quand Partir ?</h2>
 
     <h3>Les Meilleures Saisons pour Visiter la Chine</h3>
     <p>La Chine est un pays vaste avec des climats variés, mais certaines périodes sont idéales pour visiter les principales régions touristiques.</p>
 
-    <ul>
-        <li>Printemps (Mars-Mai) : Pour profiter des fleurs de cerisier et d'un temps doux dans la plupart des régions.</li>
-        <li>Automne (Septembre-Novembre) : Pour admirer les paysages colorés et bénéficier d'un climat agréable.</li>
-        <li>Été (Juin-Août) : Bien que chaud et humide dans le sud, c'est la saison des festivals et des activités estivales.</li>
-        <li>Hiver (Décembre-Février) : Froid dans le nord, mais idéal pour visiter les villes du sud comme Guangzhou et Hong Kong.</li>
+    <ul class="liste_quartier">
+        <li><span>Printemps (Mars-Mai) :</span> Pour profiter des fleurs de cerisier et d'un temps doux dans la plupart des régions.</li>
+        <li><span>Automne (Septembre-Novembre) :</span> Pour admirer les paysages colorés et bénéficier d'un climat agréable.</li>
+        <li><span>Été (Juin-Août) :</span> Bien que chaud et humide dans le sud, c'est la saison des festivals et des activités estivales.</li>
+        <li><span>Hiver (Décembre-Février) :</span> Froid dans le nord, mais idéal pour visiter les villes du sud comme Guangzhou et Hong Kong.</li>
     </ul>   
     <p>Évitez la saison des pluies (Juin-Juillet) dans le sud et la période des typhons (Août-Septembre) pour un voyage plus confortable.</p>
 
-    <h2>Conseils Pratiques</h2>
+    <h2 class="sous_sous_titre">Conseils Pratiques</h2>
 
     <p>Pour un voyage réussi en Chine, voici quelques conseils pratiques à garder en tête :</p>
 
-    <ul>
-        <li>Visa : La plupart des nationalités nécessitent un visa pour entrer en Chine. Assurez-vous de vérifier les exigences spécifiques.</li>
-        <li>Hébergement : Réservez à l'avance, surtout pendant les saisons touristiques et les fêtes nationales chinoises.</li>
-        <li>Langue : Apprenez quelques phrases de base en mandarin ou utilisez une application de traduction pour faciliter la communication.</li>
-        <li>Wi-Fi : Louez un pocket Wi-Fi ou une carte SIM locale, mais notez que certains services comme Google et Facebook sont bloqués en Chine.</li>
+    <ul class="liste_quartier">
+        <li><span>Visa :</span> La plupart des nationalités nécessitent un visa pour entrer en Chine. Assurez-vous de vérifier les exigences spécifiques.</li>
+        <li><span>Hébergement :</span> Réservez à l'avance, surtout pendant les saisons touristiques et les fêtes nationales chinoises.</li>
+        <li><span>Langue :</span> Apprenez quelques phrases de base en mandarin ou utilisez une application de traduction pour faciliter la communication.</li>
+        <li><span>Wi-Fi :</span> Louez un pocket Wi-Fi ou une carte SIM locale, mais notez que certains services comme Google et Facebook sont bloqués en Chine.</li>
     </ul>   
-
-    <h2>Informations Utiles</h2>
+    
+    <h2 class="sous_sous_titre">Informations Utiles</h2>
     <p>Quelques informations pratiques pour faciliter votre séjour en Chine :</p>
+    
+    <div class="conseil_japan">
+        <section class="conseil"> 
+                <img src="/MesDestinations/assets/image/icon/drapeau_chine.png" alt="drapeau chine" class="icon">
+                <h3>Langue : Mandarin</h3>
+                <p>Le mandarin est la langue officielle. L'anglais est peu parlé en dehors des zones touristiques et des grandes villes.</p>
+        </section>
 
+        <section class="conseil">
+                <img src="/MesDestinations/assets/image/icon/yen.png" alt="monnaie yuan" class="icon"> 
+                <h3> Monnaie : Yuan (CNY)</h3>
+                <p>Le yuan (ou Renminbi) est la monnaie officielle. Le paiement mobile (WeChat Pay/Alipay) est dominant, moins de liquide utilisé qu'au Japon.</p>
+        </section>
+
+        <section class="conseil">
+            <img src="/MesDestinations/assets/image/icon/train_japonais.png" alt="train chinois" class="icon"> 
+            <h3>Transport : Train à grande vitesse</h3>
+            <p>Le réseau ferroviaire à grande vitesse est excellent. Achetez les billets à l'avance, surtout pendant les fêtes.</p>
+        </section>
+
+        <section class="conseil">
+            <img src="/MesDestinations/assets/image/icon/culture_chine.png" alt="icon bouddha" class="icon"> 
+            <h3>Culture : Respect et Ponctualité</h3>
+            <p>Le respect des aînés et des traditions est fondamental. La ponctualité est très appréciée lors des rencontres formelles.</p>
+        </section>
+
+        <section class="conseil">
+            <img src="/MesDestinations/assets/image/icon/nouille.png" alt="icon nouilles" class="icon">
+            <h3> Gastronomie : Diversité Régionale</h3>
+            <p>La Chine offre une diversité culinaire immense : du canard laqué à Pékin aux plats épicés du Sichuan, chaque région a ses spécialités.</p>
+        </section>
+    </div>
 </div>
 </section>
-
-
-
 
 </main>
 
