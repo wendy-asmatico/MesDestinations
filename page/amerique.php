@@ -2,7 +2,7 @@
 
 <main>
     <section class="banniere_asie">
-        <img src="/MesDestinations/assets/image/amerique_nord.jpg" alt="image représentant l'Amérique du Nord" class="image_asie">
+        <img src="https://www.blogrando.com/wp-content/uploads/2022/02/Les-6-plus-belles-villes-a-visiter-en-Amerique-du-Sud.jpeg" alt="image représentant l'Amérique du Nord" class="image_asie">
         <h1>Amérique du Nord</h1>
 
         <p>Partez à la découverte de l’Amérique du Nord, un continent de vastes paysages, de métropoles trépidantes et de cultures fascinantes. Du charme naturel du Canada à l’énergie des États-Unis, vivez une aventure inoubliable entre nature et modernité.</p>
@@ -17,7 +17,7 @@
             <h2 class="sous_titre_japon">Le Canada : Immensité, Nature et Accueil Chaleureux</h2>
             <p>Le Canada séduit par ses grands espaces, sa nature préservée et la gentillesse de ses habitants. Entre montagnes, forêts, lacs et villes dynamiques, le pays offre un équilibre parfait entre aventure et détente.</p>
 
-            <img src="/MesDestinations/assets/image/canada.jpg" alt="Paysage canadien avec montagnes et lacs" class="image_article_japon">
+            <img src="https://img.static-kl.com/images/media/EF8010E6-3C87-49A9-A503E582E8ADE696" alt="Paysage canadien avec montagnes et lacs" class="image_article_japon">
 
             <h2 class="sous_titre_japon">Destinations Incontournables</h2>
 
@@ -61,31 +61,28 @@
             <h2 class="sous_sous_titre">Informations Utiles</h2>
             <div class="conseil_japan">
                 <section class="conseil"> 
-                    <img src="/MesDestinations/assets/image/icon/drapeau_canada.png" alt="drapeau canada" class="icon">
+                    <img src="/MesDestinations/assets/image/icon/english.png" alt="drapeau canada" class="icon">
                     <h3>Langues : Français & Anglais</h3>
                     <p>Le bilinguisme est au cœur de la culture canadienne, particulièrement au Québec.</p>
                 </section>
 
                 <section class="conseil">
-                    <img src="/MesDestinations/assets/image/icon/dollar_canadien.png" alt="dollar canadien" class="icon"> 
-                    <h3>Monnaie : Dollar Canadien (CAD)</h3>
+<img width="100" height="100" src="https://img.icons8.com/clouds/100/money.png" alt="money"/>                    <h3>Monnaie : Dollar Canadien (CAD)</h3>
                     <p>Les paiements électroniques sont très répandus, mais prévoyez un peu de liquide pour les petits commerces.</p>
                 </section>
 
                 <section class="conseil">
-                    <img src="/MesDestinations/assets/image/icon/train_canada.png" alt="train canada" class="icon"> 
-                    <h3>Transport : Train & Avion</h3>
+<img width="100" height="100" src="https://img.icons8.com/clouds/100/airport.png" alt="airport"/>                    <h3>Transport : Train & Avion</h3>
                     <p>Via Rail relie les grandes villes, mais les distances restent longues : l’avion est souvent plus pratique.</p>
                 </section>
 
                 <section class="conseil">
-                    <img src="/MesDestinations/assets/image/icon/culture_canada.png" alt="culture canadienne" class="icon"> 
-                    <h3>Culture : Nature et Tolérance</h3>
+<img width="100" height="100" src="https://img.icons8.com/clouds/100/snowman.png" alt="snowman"/>                    <h3>Culture : Nature et Tolérance</h3>
                     <p>Les Canadiens sont connus pour leur gentillesse et leur respect de l’environnement.</p>
                 </section>
 
                 <section class="conseil">
-                    <img src="/MesDestinations/assets/image/icon/sirop_erable.png" alt="sirop d'érable" class="icon">
+<img width="100" height="100" src="https://img.icons8.com/clouds/100/maple-leaf.png" alt="maple-leaf"/>                    <h3>Culture : Nature et Tolérance</h3>
                     <h3>Gastronomie : Sirop d’Érable et Poutine</h3>
                     <p>Dégustez les plats emblématiques : poutine, saumon, tourtière et bien sûr, le sirop d’érable !</p>
                 </section>
@@ -103,7 +100,7 @@
             <h2 class="sous_titre_japon">Les États-Unis : Diversité, Énergie et Rêves Américains</h2>
             <p>Les États-Unis sont un pays de contrastes saisissants, où les mégapoles futuristes côtoient des paysages naturels à couper le souffle. Chaque État offre une identité propre, un morceau du rêve américain.</p>
 
-            <img src="/MesDestinations/assets/image/usa.jpg" alt="Paysage américain combinant gratte-ciels et nature" class="image_article_japon">
+            <img src="https://monsieurmadameexplore.com/wp-content/uploads/2023/09/NYC-Top-of-The-Rock-1-cover-2048x748.jpg" alt="Paysage américain combinant gratte-ciels et nature" class="image_article_japon">
 
             <h2 class="sous_titre_japon">Destinations Incontournables</h2>
 
@@ -148,32 +145,28 @@
             <h2 class="sous_sous_titre">Informations Utiles</h2>
             <div class="conseil_japan">
                 <section class="conseil"> 
-                    <img src="/MesDestinations/assets/image/icon/drapeau_usa.png" alt="drapeau usa" class="icon">
+                    <img src="/MesDestinations/assets/image/icon/english.png" alt="drapeau usa" class="icon">
                     <h3>Langue : Anglais</h3>
                     <p>L’anglais est la langue officielle, mais l’espagnol est très présent dans le sud et l’ouest.</p>
                 </section>
 
                 <section class="conseil">
-                    <img src="/MesDestinations/assets/image/icon/dollar_us.png" alt="dollar us" class="icon"> 
-                    <h3>Monnaie : Dollar Américain (USD)</h3>
+<img width="100" height="100" src="https://img.icons8.com/clouds/100/money.png" alt="money"/>                    <h3>Monnaie : Dollar Américain (USD)</h3>
                     <p>Les cartes bancaires sont universellement acceptées. Le pourboire est essentiel dans la culture américaine.</p>
                 </section>
 
                 <section class="conseil">
-                    <img src="/MesDestinations/assets/image/icon/car_usa.png" alt="voiture usa" class="icon"> 
-                    <h3>Transport : Voiture & Avion</h3>
+<img width="100" height="100" src="https://img.icons8.com/clouds/100/car.png" alt="car"/>                    <h3>Transport : Voiture & Avion</h3>
                     <p>Les distances sont vastes : la voiture est reine pour explorer le pays à son rythme.</p>
                 </section>
 
                 <section class="conseil">
-                    <img src="/MesDestinations/assets/image/icon/culture_usa.png" alt="culture américaine" class="icon"> 
-                    <h3>Culture : Diversité et Dynamisme</h3>
+<img width="100" height="100" src="https://img.icons8.com/clouds/100/grand-canyon.png" alt="grand-canyon"/>                    <h3>Culture : Diversité et Dynamisme</h3>
                     <p>Les États-Unis regroupent une incroyable diversité culturelle, du jazz à la pop culture.</p>
                 </section>
 
                 <section class="conseil">
-                    <img src="/MesDestinations/assets/image/icon/burger.png" alt="burger" class="icon">
-                    <h3>Gastronomie : Fast-Food et Saveurs Régionales</h3>
+<img width="100" height="100" src="https://img.icons8.com/clouds/100/hamburger.png" alt="hamburger"/>                    <h3>Gastronomie : Fast-Food et Saveurs Régionales</h3>
                     <p>Burgers, ribs, bagels ou plats cajuns : chaque région a sa spécialité culinaire.</p>
                 </section>
             </div>

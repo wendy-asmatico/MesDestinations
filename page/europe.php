@@ -169,7 +169,7 @@
                 </section>
 
                 <section class="conseil">
-                    <img src="/MesDestinations/assets/image/icon/culture_suisse.png" alt="culture suisse" class="icon"> 
+                    <img src="/MesDestinations/assets/image/icon/montre.png" alt="culture suisse" class="icon"> 
                     <h3>Culture : Précision et Calme</h3>
                     <p>Les Suisses valorisent la ponctualité, le respect et la discrétion.</p>
                 </section>

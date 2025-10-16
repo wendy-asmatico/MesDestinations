@@ -2,7 +2,7 @@
 
 <main>
     <section class="banniere_asie">
-        <img src="/MesDestinations/assets/image/afrique_nord.jpg" alt="image représentant l'Afrique du Nord" class="image_asie">
+        <img src="/MesDestinations/assets/image/afrique.jpg" alt="image représentant l'Afrique du Nord" class="image_asie">
         <h1>Afrique du Nord</h1>
 
         <p>Découvrez l’Afrique du Nord, une terre de lumière et de contrastes où le désert, la mer et les montagnes s’unissent dans une beauté envoûtante. Le Maroc et la Tunisie vous accueillent avec hospitalité, traditions et saveurs exotiques.</p>
@@ -64,32 +64,28 @@
             <h2 class="sous_sous_titre">Informations Utiles</h2>
             <div class="conseil_japan">
                 <section class="conseil"> 
-                    <img src="/MesDestinations/assets/image/icon/drapeau_maroc.png" alt="drapeau marocain" class="icon">
-                    <h3>Langue : Arabe & Français</h3>
+                <img width="100" height="100" src="https://img.icons8.com/clouds/100/arabic-book.png" alt="arabic-book"/>                    <h3>Langue : Arabe & Français</h3>
                     <p>L’arabe est la langue officielle, mais le français est largement parlé dans tout le pays.</p>
                 </section>
 
                 <section class="conseil">
-                    <img src="/MesDestinations/assets/image/icon/dirham.png" alt="dirham" class="icon"> 
-                    <h3>Monnaie : Dirham Marocain (MAD)</h3>
+<img width="100" height="100" src="https://img.icons8.com/clouds/100/purse-front-view.png" alt="purse-front-view"/>                    <h3>Monnaie : Dirham Marocain (MAD)</h3>
                     <p>Le dirham est la devise nationale. Les paiements en espèces sont privilégiés dans les souks.</p>
                 </section>
 
                 <section class="conseil">
-                    <img src="/MesDestinations/assets/image/icon/train_maroc.png" alt="train marocain" class="icon"> 
+                    <img src="/MesDestinations/assets/image/icon/train_japonais.png" alt="train marocain" class="icon"> 
                     <h3>Transport : Train & Bus</h3>
                     <p>ONCF propose un réseau ferroviaire moderne, notamment le TGV entre Tanger et Casablanca.</p>
                 </section>
 
                 <section class="conseil">
-                    <img src="/MesDestinations/assets/image/icon/culture_maroc.png" alt="culture maroc" class="icon"> 
-                    <h3>Culture : Hospitalité et Tradition</h3>
+<img width="100" height="100" src="https://img.icons8.com/clouds/100/tea-cup.png" alt="tea-cup"/>                    <h3>Culture : Hospitalité et Tradition</h3>
                     <p>L’accueil marocain est légendaire : le thé à la menthe est un symbole de convivialité.</p>
                 </section>
 
                 <section class="conseil">
-                    <img src="/MesDestinations/assets/image/icon/tagine.png" alt="tagine" class="icon">
-                    <h3>Gastronomie : Épices et Saveurs</h3>
+<img width="100" height="100" src="https://img.icons8.com/clouds/100/merry-pie.png" alt="merry-pie"/>                    <h3>Gastronomie : Épices et Saveurs</h3>
                     <p>Goûtez aux tajines, couscous, pastillas et pâtisseries orientales parfumées à la fleur d’oranger.</p>
                 </section>
             </div>
@@ -107,7 +103,7 @@
             <h2 class="sous_titre_japon">La Tunisie : Entre Mer, Désert et Patrimoine</h2>
             <p>Petite par la taille mais immense par sa diversité, la Tunisie allie plages méditerranéennes, médinas authentiques et vestiges romains impressionnants. Un voyage entre culture, détente et aventure.</p>
 
-            <img src="/MesDestinations/assets/image/tunisie.jpg" alt="Image représentant la Tunisie, ses plages et son désert" class="image_article_japon">
+            <img src="https://tunisie.co/uploads/images/content/tunis-050525-1.jpg" alt="Image représentant la Tunisie, ses plages et son désert" class="image_article_japon">
 
             <h2 class="sous_titre_japon">Destinations Incontournables</h2>
 
@@ -150,32 +146,29 @@
             <h2 class="sous_sous_titre">Informations Utiles</h2>
             <div class="conseil_japan">
                 <section class="conseil"> 
-                    <img src="/MesDestinations/assets/image/icon/drapeau_tunisie.png" alt="drapeau tunisie" class="icon">
+                <img width="100" height="100" src="https://img.icons8.com/clouds/100/arabic-book.png" alt="arabic-book"/>                    <h3>Langue : Arabe & Français</h3>
                     <h3>Langue : Arabe & Français</h3>
                     <p>L’arabe est la langue officielle, mais le français est largement compris et utilisé.</p>
                 </section>
 
                 <section class="conseil">
-                    <img src="/MesDestinations/assets/image/icon/dinar_tunisien.png" alt="dinar tunisien" class="icon"> 
-                    <h3>Monnaie : Dinar Tunisien (TND)</h3>
+                <img width="100" height="100" src="https://img.icons8.com/clouds/100/purse-front-view.png" alt="purse-front-view"/>                    <h3>Monnaie : Dinar Tunisien (TND)</h3>
                     <p>Les cartes sont acceptées dans les hôtels, mais le liquide est souvent préféré dans les marchés.</p>
                 </section>
 
                 <section class="conseil">
-                    <img src="/MesDestinations/assets/image/icon/train_tunisie.png" alt="train tunisie" class="icon"> 
+                    <img src="/MesDestinations/assets/image/icon/train_japonais.png" alt="train tunisie" class="icon"> 
                     <h3>Transport : Bus & Train</h3>
                     <p>Les transports publics sont économiques et couvrent bien le territoire.</p>
                 </section>
 
                 <section class="conseil">
-                    <img src="/MesDestinations/assets/image/icon/culture_tunisie.png" alt="culture tunisienne" class="icon"> 
-                    <h3>Culture : Hospitalité et Artisanat</h3>
+<img width="100" height="100" src="https://img.icons8.com/clouds/100/cinnamon-sticks.png" alt="cinnamon-sticks"/>                    <h3>Culture : Hospitalité et Artisanat</h3>
                     <p>La Tunisie est réputée pour son accueil chaleureux et son artisanat raffiné (cuir, céramique, tapis).</p>
                 </section>
 
                 <section class="conseil">
-                    <img src="/MesDestinations/assets/image/icon/couscous.png" alt="couscous tunisien" class="icon">
-                    <h3>Gastronomie : Saveurs Méditerranéennes</h3>
+<img width="100" height="100" src="https://img.icons8.com/clouds/100/fish.png" alt="fish"/>                    <h3>Gastronomie : Saveurs Méditerranéennes</h3>
                     <p>Dégustez le couscous, la brik à l’œuf, le poisson grillé et les dattes du désert.</p>
                 </section>
             </div>
